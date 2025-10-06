@@ -8,6 +8,6 @@ def run():
   Run the crew.
   """
   inputs = {
-    'topic': 'AI Engineering'
+    'topic': 'Latest AI development',
   }
   LatestAiDevelopmentCrew().crew().kickoff(inputs=inputs)
